@@ -231,7 +231,7 @@ footer ul{list-style:none}footer li{padding:6px 0}footer li a{display:inline-blo
 #lot b{display:block;font:400 calc(17*var(--u))/1.05 Anton,Impact,sans-serif}#lot i{display:block;font:300 calc(14*var(--u))/1.1 Jost;letter-spacing:-.03em}#lot:hover b{color:#fff}#lot:hover i{text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:3px;text-underline-offset:5px}
 #rowCap{margin-top:26px;display:flex;flex-wrap:wrap;gap:2px 14px;align-items:baseline;min-height:34px}#rowCap b{font:400 24px/1.2 Anton,Impact,sans-serif}#rowCap span{color:#c5c3c4}
 footer .end{display:flex;flex-wrap:wrap;gap:22px 50px;align-items:center;justify-content:space-between;margin-top:clamp(36px,7vh,80px)}
-footer .of{display:flex;align-items:center;gap:16px}footer .of img{width:190px;height:auto;transition:transform .5s var(--ease)}footer .of:hover img{transform:translateX(6px)}
+footer .of{display:flex;align-items:center;gap:.45em}footer .of img{height:1.25em;width:auto;transition:transform .5s var(--ease)}footer .of:hover img{transform:translateX(6px)}
 
 /* project */
 dialog{border:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;background:var(--paper-l);color:var(--ink);overflow:hidden}
@@ -277,7 +277,7 @@ dialog[open]{display:grid;grid-template-columns:minmax(300px,27vw) 1fr}
  dialog[open]{grid-template-columns:1fr;grid-template-rows:46dvh 1fr}#dStrip{order:0}#dInfo{order:1;border-right:0;border-top:var(--fw) solid var(--red);padding-top:18px}#dInfo h2{margin-top:20px}#dInfo{display:block}
 }
 @media(min-width:561px) and (max-width:900px){#stageBox{width:calc(56vw - 2.4*var(--pad))}}
-@media(max-width:560px){header .btn{padding:0 14px}footer .of{flex-wrap:wrap;gap:6px 14px}#creds{grid-template-columns:1fr 1fr}#creds li:last-child{grid-column:1/-1}#creds li:last-child .sign{aspect-ratio:3/1}#creds strong{min-height:0}}
+@media(max-width:560px){header .btn{padding:0 14px}#creds{grid-template-columns:1fr 1fr}#creds li:last-child{grid-column:1/-1}#creds li:last-child .sign{aspect-ratio:3/1}#creds strong{min-height:0}}
 @media(max-height:620px) and (min-width:901px){#buildHead{display:none}.home .txt{display:none}}
 /* reduced motion: same content, nothing moves by itself */
 .rm *{animation-duration:.01ms!important;transition-duration:.01ms!important;transition-delay:0s!important}
