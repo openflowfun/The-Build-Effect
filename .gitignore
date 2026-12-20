@@ -1,3 +1,9 @@
 source-media/
 .claude/
 .DS_Store
+# original badge files (web copies are in assets/img)
+/ArchiPro.png
+/Licensed Building Practitioner.png
+/Registered Master Builder.png
+/Site-Safe-member.png
+/SiteWise Gold*.png
